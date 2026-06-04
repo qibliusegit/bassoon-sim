@@ -1,0 +1,21 @@
+you have a website with like a music staff on the left and maybe sheet music on the right, there's probably an api to pull for images of like basic stuff or i could just upload 
+things that are already open source
+
+the left has a picture of the front and back of a bassoon and the keys would initially start out being white in color, when you press on a key on your keyboard to activate a key
+the color of the key would turn red or yellow or some color to signify that it's being pressed
+
+effectively just an online sim
+
+realistically to run the website i would want to use html/css
+
+and then for the actual bassoon playing maybe i use javascript? i'll need to see what all i could run but it's probably javascript since this would be hosted on vercel or smth
+
+
+the bassoon has i think around like 20-30 keys? and then i'd just need to add it so if certain keys are pressed at the same time it would register different notes, maybe at most
+i do like 3 octaves? i think that scope isn't bad, and i could just reference a fingering chart for finding it and credit it.
+
+initial challenges:
+- figuring out how to connect javascript to an html website (this is a lot easier so actually just learning javascript)
+- finding a decent render of a bassoon (or just making one myself)
+
+well, nothing to do except get started!
